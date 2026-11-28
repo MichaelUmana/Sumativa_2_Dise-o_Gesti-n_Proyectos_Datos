@@ -13,6 +13,7 @@ Análisis exploratorio y visualización del dataset **Mall Customers** (200 regi
 
 ## 📊 Fuente de datos
 - **Archivo:** `Mall Customers.xlsx`
+    - Link: https://www.kaggle.com/datasets/simtoor/mall-customers/data
 - **Registros:** 200 casos
 - **Variables:** CustomerID, Gender, Age, Education, Marital Status, Annual Income (k$), Spending Score (1-100)
 - **Nota:** El archivo de datos no se incluye en el repositorio. Solicítalo al autor o descárgalo desde la plataforma del curso.
