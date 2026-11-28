@@ -1,8 +1,9 @@
 # Datos crudos (no subir)
-data/*.xlsx
-data/*.csv
+*.xlsx
+*.csv
 
 # Archivos temporales de Colab
+tmp/
 .ipynb_checkpoints/
 *~
 
