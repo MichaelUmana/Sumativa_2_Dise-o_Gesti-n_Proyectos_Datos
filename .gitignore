@@ -1,0 +1,15 @@
+# Datos crudos (no subir)
+data/*.xlsx
+data/*.csv
+
+# Archivos temporales de Colab
+.ipynb_checkpoints/
+*~
+
+# Entornos virtuales
+venv/
+env/
+
+# Secretos
+.env
+*.key
